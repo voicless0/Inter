@@ -5,6 +5,8 @@ A fast, minimal game launcher for Windows 10 and 11. All your games in one place
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/436d8dc9-8226-4be4-b7ae-e813a284cfcf" />
 
 
+⚠️INTER DOES NOT SHIP ANY GAME FILES, ITS JUST A LAUNCHER FOR GAMES YOU ALREADY OWN
+
 ## Features
 
 - Finds games from Steam, Epic and other launchers, and games without any launcher
