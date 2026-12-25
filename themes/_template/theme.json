@@ -3,7 +3,7 @@
   "author": "Your name",
   "description": "One short sentence",
   "version": 1,
-  "format": 1,
+  "format": 2,
   "layout": "rows",
 
   "colors": {

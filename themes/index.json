@@ -12,6 +12,19 @@
         "preview.jpg": 35218,
         "theme.json": 1497
       }
+    },
+    {
+      "id": "docked",
+      "name": "Docked",
+      "author": "voicless0",
+      "description": "A row of square tiles and round buttons, in black or white",
+      "version": 1,
+      "format": 2,
+      "layout": "tiles",
+      "files": {
+        "preview.jpg": 58948,
+        "theme.json": 918
+      }
     }
   ]
 }

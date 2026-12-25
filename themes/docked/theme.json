@@ -1,0 +1,38 @@
+{
+  "name": "Docked",
+  "author": "voicless0",
+  "description": "A row of square tiles and round buttons, in black or white",
+  "version": 1,
+  "format": 2,
+  "layout": "tiles",
+  "colors": {
+    "background": "#2D2D2D",
+    "text": "#FFFFFF",
+    "dim": "#ABABAB",
+    "accent": "#19BDEB",
+    "on_accent": "#0B2027",
+    "panel": "#484848",
+    "edge": "#6C6C6C",
+    "gold": "#FFB320",
+    "danger": "#F2553F"
+  },
+  "background": { "kind": "color" },
+  "variants": [
+    { "name": "Black" },
+    {
+      "name": "White",
+      "colors": {
+        "background": "#EBEBEB",
+        "text": "#2D2D2D",
+        "dim": "#6B6B6B",
+        "accent": "#1C6CE8",
+        "on_accent": "#FFFFFF",
+        "panel": "#FFFFFF",
+        "edge": "#C6C6C6",
+        "gold": "#EB9A00",
+        "danger": "#E03C2A"
+      }
+    }
+  ],
+  "cards": { "width": 176, "height": 176, "radius": 2, "grow": 1.0, "focus": "ring", "ring": 5 }
+}

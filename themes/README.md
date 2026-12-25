@@ -25,8 +25,8 @@ Every value is optional. Whatever you leave out comes from the default look.
 |---|---|
 | `name`, `author`, `description` | Shown on the Themes page |
 | `version` | Raise it by 1 with every change you publish, so others get the update |
-| `format` | Leave at `1` |
-| `layout` | `"rows"` (rows of covers) or `"cross"` (icon bar with a list) |
+| `format` | `2`. With `1` the theme also works in Inter 1.1.0, but then leave out `tiles` and `colors` in variants |
+| `layout` | `"rows"` (rows of covers), `"cross"` (icon bar with a list) or `"tiles"` (square tiles above round buttons) |
 | `text_scale` | Text size, 0.8 to 1.3 |
 | `speed` | Speed of animations, 0.3 to 3.0 |
 
@@ -60,10 +60,19 @@ Every value is optional. Whatever you leave out comes from the default look.
 ]
 ```
 
-The first one is used until someone picks another. With exactly 12 there is also **By month**: January uses the first color, December the last, and it gets darker at night.
-See [`crosswave/theme.json`](crosswave/theme.json) for a full example.
+A variant can also have its own `colors`. They replace the ones of the theme, for example for a light and a dark version:
 
-**`cards`** (with `cross` only used in the library and on the details page)
+```json
+"variants": [
+  { "name": "Black" },
+  { "name": "White", "colors": { "background": "#EBEBEB", "text": "#2D2D2D" } }
+]
+```
+
+The first one is used until someone picks another. With exactly 12 there is also **By month**: January uses the first color, December the last, and it gets darker at night.
+See [`crosswave/theme.json`](crosswave/theme.json) and [`docked/theme.json`](docked/theme.json) for full examples.
+
+**`cards`** (with `cross` and `tiles` only used in the library and on the details page. With `tiles`, square cards show the best part of the cover)
 
 | Value | Meaning |
 |---|---|
