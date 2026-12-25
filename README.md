@@ -2,7 +2,8 @@
 
 A fast, minimal game launcher for Windows 10 and 11. All your games in one place, no account needed.
 
-![Big Picture with the Crosswave theme](themes/crosswave/preview.jpg)
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/436d8dc9-8226-4be4-b7ae-e813a284cfcf" />
+
 
 ## Features
 
@@ -20,6 +21,9 @@ A fast, minimal game launcher for Windows 10 and 11. All your games in one place
 3. Start it. There is no installer.
 
 Windows may show a warning at the first start, because the file is not signed.
+
+## Requirements
+You shouldn't require any additional files for installation. We do recommend having a Steam & Twitch account ready for your API Keys (This is **entirely optional** and just enhances user experience due to better Covers)
 
 ## Is it safe?
 
