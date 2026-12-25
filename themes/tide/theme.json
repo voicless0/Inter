@@ -1,0 +1,26 @@
+{
+  "name": "Tide",
+  "author": "voicless0",
+  "description": "Calm waves in deep blue",
+  "version": 1,
+  "format": 1,
+  "layout": "rows",
+  "colors": {
+    "background": "#06101F",
+    "text": "#EAF4FF",
+    "dim": "#8FAAC8",
+    "accent": "#6FD3FF",
+    "on_accent": "#04121F",
+    "panel": "#0C1C33",
+    "edge": "#274668"
+  },
+  "background": {
+    "kind": "image",
+    "file": "background.jpg",
+    "brightness": 1.0,
+    "shade_left": 0.0,
+    "shade_bottom": 0.35
+  },
+  "cards": { "radius": 22, "grow": 1.09, "focus": "glow" },
+  "speed": 0.8
+}

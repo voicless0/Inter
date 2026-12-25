@@ -1,0 +1,21 @@
+{
+  "name": "Daylight",
+  "author": "voicless0",
+  "description": "Bright and centered",
+  "version": 1,
+  "format": 1,
+  "layout": "rows",
+  "colors": {
+    "background": "#F1F2F5",
+    "text": "#16181D",
+    "dim": "#5E6470",
+    "accent": "#E4552B",
+    "on_accent": "#FFFFFF",
+    "panel": "#FFFFFF",
+    "edge": "#C9CDD6",
+    "danger": "#C22038"
+  },
+  "background": { "kind": "gradient", "top": "#FFFFFF", "bottom": "#DDE1EA" },
+  "cards": { "width": 200, "height": 200, "gap": 22, "radius": 6, "grow": 1.05, "focus": "bar", "ring": 5 },
+  "screen": { "hero": "center", "rows_top": 350, "margin": 72, "menu": "right" }
+}

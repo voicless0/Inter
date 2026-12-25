@@ -1,0 +1,50 @@
+{
+  "name": "My Theme",
+  "author": "Your name",
+  "description": "One short sentence",
+  "version": 1,
+  "format": 1,
+  "layout": "rows",
+
+  "colors": {
+    "background": "#000000",
+    "text": "#EEF0F5",
+    "dim": "#8C909C",
+    "accent": "#F5F6FA",
+    "on_accent": "#000000",
+    "panel": "#0C0C10",
+    "edge": "#343642",
+    "gold": "#FACC15",
+    "danger": "#DC3648"
+  },
+
+  "background": {
+    "kind": "game",
+    "brightness": 0.82,
+    "shade_left": 0.8,
+    "shade_bottom": 0.92
+  },
+
+  "cards": {
+    "width": 150,
+    "height": 225,
+    "gap": 18,
+    "radius": 14,
+    "grow": 1.07,
+    "focus": "ring",
+    "ring": 3
+  },
+
+  "screen": {
+    "margin": 64,
+    "rows_top": 338,
+    "hero": "left",
+    "clock": "right",
+    "title": true,
+    "menu": "left",
+    "menu_width": 320
+  },
+
+  "text_scale": 1.0,
+  "speed": 1.0
+}

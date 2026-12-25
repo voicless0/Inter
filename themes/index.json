@@ -1,0 +1,31 @@
+{
+  "themes": [
+    {
+      "id": "daylight",
+      "name": "Daylight",
+      "author": "voicless0",
+      "description": "Bright and centered",
+      "version": 1,
+      "format": 1,
+      "layout": "rows",
+      "files": {
+        "preview.jpg": 46776,
+        "theme.json": 628
+      }
+    },
+    {
+      "id": "tide",
+      "name": "Tide",
+      "author": "voicless0",
+      "description": "Calm waves in deep blue",
+      "version": 1,
+      "format": 1,
+      "layout": "rows",
+      "files": {
+        "background.jpg": 83863,
+        "preview.jpg": 49943,
+        "theme.json": 554
+      }
+    }
+  ]
+}
