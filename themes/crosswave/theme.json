@@ -1,0 +1,36 @@
+{
+  "name": "Crosswave",
+  "author": "voicless0",
+  "description": "Icon bar and a flowing wave, in 12 colors",
+  "version": 1,
+  "format": 1,
+  "layout": "cross",
+  "colors": {
+    "text": "#F4F1F6",
+    "dim": "#C3B9C9",
+    "accent": "#FFFFFF",
+    "on_accent": "#1A1020"
+  },
+  "background": {
+    "kind": "wave",
+    "top": "#2C1033",
+    "bottom": "#5E3568",
+    "wave": "#D6BCDC"
+  },
+  "variants": [
+    { "name": "Purple", "top": "#2C1033", "bottom": "#5E3568", "wave": "#D6BCDC" },
+    { "name": "Silver", "top": "#3A3E44", "bottom": "#7C838C", "wave": "#D5DAE0" },
+    { "name": "Gold", "top": "#4A3508", "bottom": "#9A7624", "wave": "#EBCF8C" },
+    { "name": "Lime", "top": "#26400C", "bottom": "#6A9030", "wave": "#CBE59A" },
+    { "name": "Rose", "top": "#4C1730", "bottom": "#A2526F", "wave": "#F0B4C8" },
+    { "name": "Green", "top": "#0B3A1C", "bottom": "#2F8048", "wave": "#A0E0B2" },
+    { "name": "Violet", "top": "#241A52", "bottom": "#5D4FA6", "wave": "#BCB2F0" },
+    { "name": "Teal", "top": "#063B42", "bottom": "#23838C", "wave": "#98DEE2" },
+    { "name": "Blue", "top": "#08244E", "bottom": "#2C62A6", "wave": "#9CC4F2" },
+    { "name": "Amber", "top": "#4E2606", "bottom": "#A8621C", "wave": "#F2C08A" },
+    { "name": "Brown", "top": "#33210F", "bottom": "#75553A", "wave": "#D8BC9C" },
+    { "name": "Red", "top": "#4A0C10", "bottom": "#A03034", "wave": "#F0A2A0" }
+  ],
+  "cards": { "radius": 6, "grow": 1.06, "focus": "glow" },
+  "screen": { "menu": "right" }
+}

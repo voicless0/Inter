@@ -2,7 +2,7 @@
 
 A fast, minimal game launcher for Windows 10 and 11. All your games in one place, no account needed.
 
-![Big Picture with the Tide theme](themes/tide/preview.jpg)
+![Big Picture with the Crosswave theme](themes/crosswave/preview.jpg)
 
 ## Features
 

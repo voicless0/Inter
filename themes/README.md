@@ -25,7 +25,8 @@ Every value is optional. Whatever you leave out comes from the default look.
 |---|---|
 | `name`, `author`, `description` | Shown on the Themes page |
 | `version` | Raise it by 1 with every change you publish, so others get the update |
-| `format`, `layout` | Leave at `1` and `"rows"` |
+| `format` | Leave at `1` |
+| `layout` | `"rows"` (rows of covers) or `"cross"` (icon bar with a list) |
 | `text_scale` | Text size, 0.8 to 1.3 |
 | `speed` | Speed of animations, 0.3 to 3.0 |
 
@@ -43,13 +44,26 @@ Every value is optional. Whatever you leave out comes from the default look.
 
 | Value | Meaning |
 |---|---|
-| `kind` | `game` (art of the selected game), `image`, `gradient` or `color` |
+| `kind` | `game` (art of the selected game), `image`, `gradient`, `wave` (gradient with a moving wave) or `color` |
 | `file` | For `image`: name of the picture, for example `background.jpg` |
-| `top`, `bottom` | For `gradient`: the two colors |
+| `top`, `bottom` | For `gradient` and `wave`: the two colors |
+| `wave` | For `wave`: color of the wave |
 | `brightness` | Strength of the picture, 0 to 1 |
 | `shade_left`, `shade_bottom` | How much the picture fades out there, 0 to 1 |
 
-**`cards`**
+**`variants`** lets people choose a color in the settings. It is a list of up to 12 colors for `gradient` or `wave`:
+
+```json
+"variants": [
+  { "name": "Blue", "top": "#08244E", "bottom": "#2C62A6", "wave": "#9CC4F2" },
+  { "name": "Red", "top": "#4A0C10", "bottom": "#A03034", "wave": "#F0A2A0" }
+]
+```
+
+The first one is used until someone picks another. With exactly 12 there is also **By month**: January uses the first color, December the last, and it gets darker at night.
+See [`crosswave/theme.json`](crosswave/theme.json) for a full example.
+
+**`cards`** (with `cross` only used in the library and on the details page)
 
 | Value | Meaning |
 |---|---|
@@ -64,8 +78,8 @@ Every value is optional. Whatever you leave out comes from the default look.
 | Value | Meaning |
 |---|---|
 | `margin` | Space on the left and right |
-| `rows_top` | Where the first row starts, 150 to 480 |
-| `hero` | Game title `left` or `center` |
+| `rows_top` | Where the first row starts, 150 to 480 (only `rows`) |
+| `hero` | Game title `left` or `center` (only `rows`) |
 | `clock` | `right`, `center` or `hidden` |
 | `title` | Show the page name at the top, `true` or `false` |
 | `menu`, `menu_width` | Menu on the `left` or `right`, and its width |
